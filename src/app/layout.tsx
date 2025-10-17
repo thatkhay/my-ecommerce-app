@@ -32,3 +32,7 @@ export default function RootLayout({
     </html>
   );
 }
+
+// Import Providers component
+// Wrap children with Providers
+// Add global styles, fonts
